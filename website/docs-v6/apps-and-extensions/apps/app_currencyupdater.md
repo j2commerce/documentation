@@ -54,6 +54,7 @@ Click on **Currency Exchange Rates Updater** to open the configuration screen. T
 | **ExchangeRate-API**    | Yes              | 1,500 requests/month | Stores wanting rate limit alerts and usage tracking               |
 | **CurrencyAPI**         | Yes              | 300 requests/month   | Stores needing real-time rates for many currencies                |
 | **Open Exchange Rates** | Yes              | 1,000 requests/month | Stores needing 170+ currencies including cryptocurrency.          |
+| **AllRatesToday**       | Yes              | Free trial           | Stores needing real-time rates for 160+ currencies, any base      |
 
 ***
 
@@ -128,6 +129,25 @@ Click on **Currency Exchange Rates Updater** to open the configuration screen. T
 3. Click **Save**.
 
 ![](/img/currency-open.webp)
+
+***
+
+### AllRatesToday
+
+**Free trial:** a free key for testing. Live stores need a paid plan, starting at 5,000 requests per month.
+
+1. Go to [https://allratestoday.com/register](https://allratestoday.com/register)
+2. Create an account and sign in.
+3. Open your profile page.
+4. Copy your API key.
+
+Each update uses one request, however many currencies you have enabled. Rates are returned for your store's base currency, so nothing needs to be recalculated from USD or EUR.
+
+**Configure in J2Commerce:**
+
+1. In the Currency Updater settings, select **AllRatesToday** as the API Source.
+2. Paste your key into the **AllRatesToday API Key** field.
+3. Click **Save**.
 
 ***
 
@@ -357,7 +377,7 @@ If you don't have a key yet, see the "Get API Keys" section above, or switch to 
 
 ### Monitor Your API Usage
 
-If you use ExchangeRate-API, CurrencyAPI, or Open Exchange Rates:
+If you use ExchangeRate-API, CurrencyAPI, Open Exchange Rates, or AllRatesToday:
 
 - Log into your provider's dashboard monthly to check usage.
 - A daily update uses \~30 requests per month.
